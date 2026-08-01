@@ -51,7 +51,7 @@ python manage.py download_geoip
 ```
 
 Then open Django admin → **Security Settings** and enable the checks you need.
-``
+
 ## What this package does
 
 - Blocks requests by IP, country, user-agent
